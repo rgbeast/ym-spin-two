@@ -1,0 +1,9 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.FreeScalar.vertex_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.FreeScalar.invariant_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.FreeScalar.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.FreeScalar.vertex_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.FreeScalar.active_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.FreeScalar.energy_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.FreeScalar.mass_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.FreeScalar.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]

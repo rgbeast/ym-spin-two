@@ -1,0 +1,13 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Profile.affine_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Profile.heat_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Profile.shape_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Profile.window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Profile.product_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Profile.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Profile.explicitHeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Profile.product_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.SupportedOn.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.HeatProfile.width_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.FourierSpectrum.toCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.fourier_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Shear.Point.projectors00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Point.pure_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Point.signal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Point.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Point.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Point.Readings.pure_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Point.Readings.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Point.Observed.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

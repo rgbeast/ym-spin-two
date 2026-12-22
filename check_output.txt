@@ -1,0 +1,5 @@
+no checking program for this problem
+
+Physics Commons classifies PC-141 for expert review. No official checker
+verdict is available. The local Lean and symbolic checks are described
+in LEAN.md and their reports are in verification/.

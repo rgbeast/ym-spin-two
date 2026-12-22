@@ -1,0 +1,10 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Diagonal.Resolution.acts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.closed_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.dense_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.selfadjoint_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.complex_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.multC_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.vacuum_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.equation' depends on axioms: [propext, Classical.choice, Quot.sound]

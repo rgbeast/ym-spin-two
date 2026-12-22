@@ -1,0 +1,9 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Shear.norm_le_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.kernel_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Aperture.side_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Aperture.paired_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Aperture.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Aperture.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Aperture.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

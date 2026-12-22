@@ -1,0 +1,12 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Tube.Smear.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Tube.Smear.integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Tube.Smear.approximates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Tube.Product.ordered_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Tube.Product.line_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Tube.Product.field_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Tube.Family.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Tube.Smear.approximates_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Tube.Patch.samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Tube.Product.samples_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Tube.Family.sample_total' depends on axioms: [propext, Classical.choice, Quot.sound]

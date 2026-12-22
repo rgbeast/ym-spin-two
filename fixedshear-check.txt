@@ -1,0 +1,13 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Shear.cancel_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.select_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.fixed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.fixed_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.fixed_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.fixed_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.uniform_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.uniform_sees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.uniform_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.swap_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.uniform_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.weighted_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

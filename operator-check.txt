@@ -1,0 +1,6 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Operator.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.Chart.coeff_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.Split.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.operator_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.from_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

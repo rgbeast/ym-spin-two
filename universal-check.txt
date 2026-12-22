@@ -1,0 +1,13 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Vacuum.Input.readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Vacuum.Readings.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Vacuum.FourierData.readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Word.of_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Word.of_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Word.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Word.reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Theory.curl_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Theory.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Theory.joint_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Theory.no_low_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Theory.decay' depends on axioms: [propext, Classical.choice, Quot.sound]

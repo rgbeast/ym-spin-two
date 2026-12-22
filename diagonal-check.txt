@@ -1,0 +1,10 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Diagonal.Resolution.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.sa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.curl_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.high_of_curl' depends on axioms: [propext, Classical.choice, Quot.sound]

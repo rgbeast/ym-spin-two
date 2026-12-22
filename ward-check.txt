@@ -1,0 +1,9 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.kernelE_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.energy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.ward_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.WardData.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.pair_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.transfer_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.rates_of_ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.ward_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

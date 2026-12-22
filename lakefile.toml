@@ -1,0 +1,236 @@
+name = "spin_gap"
+version = "0.1.0"
+defaultTargets = ["SpinGap", "Continuation", "Operator", "Slab", "Ward", "Moment", "Taylor", "Support", "Schwartz", "Cutoff", "Profile", "Pairing", "Exchange", "Components", "Waves", "Spectrum", "Reduction", "Residual", "Intervals", "Vacuum", "Flux", "Surface", "Total", "Helicity", "Diagonal", "Rotation", "Local", "Energy", "Shells", "Universal", "Edge", "Channels", "Rate", "Detector", "Smooth", "WardCutoff", "LocalWard", "SpinMeasure", "Theorem1", "Optimal", "ScalarPair", "Translations", "Windows", "Insertion", "Regular", "Hamiltonian", "Resolvent", "KallenLehmann", "Shear", "Packet", "ShearSupport", "FixedShear", "HeatEdge", "BoostSpectrum", "TubeTotal", "Covariance", "LocalCriterion", "DoubleReflection", "RealCharge", "Aperture", "BoxProbe", "SpatialProbe", "BoxStability", "PlanarShear", "TwoPositions", "PositionError", "PositionRate", "AngularIdentity", "PointDifference", "SchwartzIntegral", "WeakCauchy", "DampedHolomorphy", "OscillatoryTests", "FourierUniqueness", "ConeWords", "MomentumWords"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.12.0"
+
+[[lean_lib]]
+name = "SpinGap"
+
+[[lean_lib]]
+name = "Continuation"
+
+[[lean_lib]]
+name = "Operator"
+
+[[lean_lib]]
+name = "Slab"
+
+[[lean_lib]]
+name = "Ward"
+
+[[lean_lib]]
+name = "Moment"
+
+[[lean_lib]]
+name = "Taylor"
+
+[[lean_lib]]
+name = "Support"
+
+[[lean_lib]]
+name = "Schwartz"
+
+[[lean_lib]]
+name = "Cutoff"
+
+[[lean_lib]]
+name = "Profile"
+
+[[lean_lib]]
+name = "Pairing"
+
+[[lean_lib]]
+name = "Exchange"
+
+[[lean_lib]]
+name = "Components"
+
+[[lean_lib]]
+name = "Waves"
+
+[[lean_lib]]
+name = "Spectrum"
+
+[[lean_lib]]
+name = "Reduction"
+
+[[lean_lib]]
+name = "Residual"
+
+[[lean_lib]]
+name = "Intervals"
+
+[[lean_lib]]
+name = "Vacuum"
+
+[[lean_lib]]
+name = "Flux"
+
+[[lean_lib]]
+name = "Surface"
+
+[[lean_lib]]
+name = "Total"
+
+[[lean_lib]]
+name = "Helicity"
+
+[[lean_lib]]
+name = "Diagonal"
+
+[[lean_lib]]
+name = "Rotation"
+
+[[lean_lib]]
+name = "Local"
+
+[[lean_lib]]
+name = "Energy"
+
+[[lean_lib]]
+name = "Shells"
+
+[[lean_lib]]
+name = "Universal"
+
+[[lean_lib]]
+name = "Edge"
+
+[[lean_lib]]
+name = "Channels"
+
+[[lean_lib]]
+name = "Rate"
+
+[[lean_lib]]
+name = "Detector"
+
+[[lean_lib]]
+name = "Smooth"
+
+[[lean_lib]]
+name = "WardCutoff"
+
+[[lean_lib]]
+name = "LocalWard"
+
+[[lean_lib]]
+name = "SpinMeasure"
+
+[[lean_lib]]
+name = "Theorem1"
+
+[[lean_lib]]
+name = "Optimal"
+
+[[lean_lib]]
+name = "ScalarPair"
+
+[[lean_lib]]
+name = "Translations"
+
+[[lean_lib]]
+name = "Windows"
+
+[[lean_lib]]
+name = "Insertion"
+
+[[lean_lib]]
+name = "Regular"
+
+[[lean_lib]]
+name = "Hamiltonian"
+
+[[lean_lib]]
+name = "Resolvent"
+
+[[lean_lib]]
+name = "KallenLehmann"
+
+[[lean_lib]]
+name = "Shear"
+
+[[lean_lib]]
+name = "Packet"
+
+[[lean_lib]]
+name = "ShearSupport"
+
+[[lean_lib]]
+name = "FixedShear"
+
+[[lean_lib]]
+name = "HeatEdge"
+
+[[lean_lib]]
+name = "BoostSpectrum"
+
+[[lean_lib]]
+name = "TubeTotal"
+
+[[lean_lib]]
+name = "Covariance"
+
+[[lean_lib]]
+name = "LocalCriterion"
+
+[[lean_lib]]
+name = "DoubleReflection"
+
+[[lean_lib]]
+name = "RealCharge"
+
+[[lean_lib]]
+name = "Aperture"
+
+[[lean_lib]]
+name = "BoxProbe"
+
+[[lean_lib]]
+name = "SpatialProbe"
+
+[[lean_lib]]
+name = "BoxStability"
+
+[[lean_lib]]
+name = "PlanarShear"
+
+[[lean_lib]]
+name = "TwoPositions"
+
+[[lean_lib]]
+name = "PositionError"
+
+[[lean_lib]]
+name = "PositionRate"
+
+[[lean_lib]]
+name = "AngularIdentity"
+
+[[lean_lib]]
+name = "PointDifference"
+
+[[lean_lib]]
+name = "SchwartzIntegral"
+
+[[lean_lib]]
+name = "WeakCauchy"
+
+[[lean_lib]]
+name = "DampedHolomorphy"
+
+[[lean_lib]]
+name = "OscillatoryTests"
+
+[[lean_lib]]
+name = "FourierUniqueness"
+
+[[lean_lib]]
+name = "ConeWords"
+
+[[lean_lib]]
+name = "MomentumWords"

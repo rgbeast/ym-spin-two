@@ -1,0 +1,11 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Shear.Box.Represents.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.Represents.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.Represents.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.Represents.apply_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.part_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.channel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.signal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.spatial_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.measured_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

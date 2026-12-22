@@ -1,0 +1,42 @@
+\pdftrailerid{}
+\documentclass[tikz,border=3pt,11pt]{standalone}
+\usepackage{lmodern,amsmath}
+\usetikzlibrary{arrows.meta}
+\definecolor{sea}{HTML}{11646D}
+\definecolor{ochre}{HTML}{A14420}
+\definecolor{slate}{HTML}{435869}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\small,line cap=round,line join=round]
+\begin{scope}[scale=.93]
+\def\a{2.25}
+\draw[slate,->,thin] (-.6,0)--(3.65,0) node[below] {$x_1$};
+\draw[slate,->,thin] (0,-.08)--(0,5.48) node[right] {$x_0$};
+\draw[slate,densely dashed] (\a,-.05)--(\a,4.8);
+\node[below=1pt] at (0,0) {$0$};
+\node[below=1pt] at (\a,0) {$a$};
+\draw[sea,line width=1.6pt] (0,2.75)--(0,4.75);
+\draw[ochre,line width=1.6pt] (\a,{sqrt(2.75^2-\a^2)})--(\a,{sqrt(4.75^2-\a^2)});
+\foreach \R/\z in {2.75/{r},3.75/{r+1},4.75/{r+2}}{
+  \draw[slate!70,dashed,line width=.65pt] (0,\R) arc[start angle=90,end angle={acos(\a/\R)},radius=\R];
+  \fill[sea] (0,\R) circle(2.3pt) node[left=2pt] {$\z$};
+  \fill[ochre] (\a,{sqrt(\R^2-\a^2)}) circle(2.3pt);
+}
+\draw[slate!80,thin] (0,0) -- (\a,{sqrt(3.75^2-\a^2)}) node[pos=.38,sloped,below] {$u$};
+\node[ochre,right=4pt] at (\a,3) {$B(u)$};
+\node[sea,left=2pt] at (0,1.68) {$A(u)$};
+\end{scope}
+\draw[slate!45,->,line width=.8pt] (4.0,2.72)--(5.15,2.72);
+\begin{scope}[shift={(6.08,.65)}]
+\fill[sea!10] (0,0)--(2.94,2.14)--(5.88,0)--cycle;
+\draw[slate,densely dashed] (0,2.14)--(2.94,2.14)--(2.94,0);
+\draw[slate,->,thin] (-.45,0)--(6.56,0) node[right] {$s$};
+\draw[slate,->,thin] (0,-.1)--(0,2.76) node[right] {$w_r(s)$};
+\draw[sea,line width=1.2pt] (0,0)--(2.94,2.14)--(5.88,0);
+\foreach \x/\y in {0/{r},2.94/{r+1},5.88/{r+2}}{
+  \fill[slate] (\x,0) circle(1.7pt) node[below=3pt] {$\y$};
+}
+\node[left] at (0,2.14) {$1$};
+\node[sea] at (2.94,3.78) {$\displaystyle (r+2)^2 J_a(t)=\int_r^{r+2}w_r(s)\,s F(s)\,ds$};
+\end{scope}
+\end{tikzpicture}
+\end{document}

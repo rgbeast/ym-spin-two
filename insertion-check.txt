@@ -1,0 +1,9 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Insertion.Bump.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Insertion.Bump.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Insertion.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Insertion.extend_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Insertion.internal_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Insertion.adjacent_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Insertion.Translated.internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Insertion.Translated.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

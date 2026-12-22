@@ -1,0 +1,15 @@
+SymPy 1.14.0
+PASS  check_flux
+PASS  check_spin
+PASS  check_detector
+PASS  check_projector
+PASS  check_free_sign
+PASS  check_free_pair
+PASS  check_shear
+PASS  check_window
+PASS  check_compact
+PASS  check_positions
+PASS  check_one_point
+PASS  check_charge
+PASS  check_improvement
+PASS  check_barrier

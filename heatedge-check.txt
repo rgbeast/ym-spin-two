@@ -1,0 +1,8 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Diagonal.Resolution.centered_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.centered_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.centered_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.centered_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.heat_spectrum_except' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.vacuum_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.heat_spectrum_le' depends on axioms: [propext, Classical.choice, Quot.sound]

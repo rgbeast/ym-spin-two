@@ -1,0 +1,7 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Sharp.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.channel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.spatial_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.Observation.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

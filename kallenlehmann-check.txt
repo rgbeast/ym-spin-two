@@ -1,0 +1,12 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.KL.coefficient012' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.coefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.Law.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.Law.signal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.Law.spin_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.Law.mass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.Law.condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.Law.boosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.Law.curl_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.Law.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.Law.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

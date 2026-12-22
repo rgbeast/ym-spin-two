@@ -1,0 +1,8 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.finite_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.InTube.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.JetSystem.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.JetSystem.section_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.build_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.SchwartzSpectrum.toLocalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.schwartz_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

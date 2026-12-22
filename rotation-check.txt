@@ -1,0 +1,4 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Operator.Mirror.face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.Mirror.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.Rotation.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]

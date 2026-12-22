@@ -1,0 +1,6 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Planar.Paths.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Planar.Matrix.Law.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Planar.Matrix.Law.trace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Planar.Matrix.Law.potential_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Planar.Matrix.Law.intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]

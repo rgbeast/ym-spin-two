@@ -1,0 +1,8 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Diagonal.Resolution.approx_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.approx_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.realize_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.exists_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.Projections.idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.Projections.sa' depends on axioms: [propext, Classical.choice, Quot.sound]

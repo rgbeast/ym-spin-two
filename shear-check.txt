@@ -1,0 +1,13 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.KL.shear_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.Law.shear_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.KL.Law.shear_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.kernel_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.average_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.rest_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.rest_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.ShellLaw.mass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.ShellLaw.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.projectors' depends on axioms: [propext, Classical.choice, Quot.sound]

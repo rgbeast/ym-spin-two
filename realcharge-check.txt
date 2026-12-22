@@ -1,0 +1,11 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Charge.Slice.vertical_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Charge.Slice.horizontal_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Charge.Slice.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Charge.Slice.axial_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Charge.Slice.horizontal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Charge.Slice.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.SampledWord.of_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Charge.StressReading.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Charge.Reading.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Charge.Data.localData' depends on axioms: [propext, Classical.choice, Quot.sound]

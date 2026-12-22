@@ -1,0 +1,9 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.smooth_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.cancel_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.dyadic_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Averages.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.radii_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Smearing.toAverages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Smearing.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.smearing_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

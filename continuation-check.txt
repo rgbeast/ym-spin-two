@@ -1,0 +1,7 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Modes.hol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Modes.match_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Modes.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.build_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.spectral_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

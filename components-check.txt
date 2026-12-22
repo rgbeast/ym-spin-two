@@ -1,0 +1,10 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Components.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Components.plane_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Components.support_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Components.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Components.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Components.support_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Components.combine_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Components.Data.toPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.component_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

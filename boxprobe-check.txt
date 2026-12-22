@@ -1,0 +1,8 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Shear.Box.mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.mean_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.mean_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.diff_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.probe_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.probe_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Shear.Box.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

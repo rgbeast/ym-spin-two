@@ -1,0 +1,37 @@
+Project modules 76, direct external imports 28
+Unique declarations 4094, including 1278 definitions and 2516 theorems
+Identical repeats 2, unsafe or partial declarations excluded 425
+Axioms in the dependency closure #[propext, Classical.choice, Quot.sound]
+No excluded project declaration in that closure
+Checked SpinGap.Theory.mass_gap
+Checked SpinGap.Theory.operator_gap
+Checked SpinGap.Theory.hamiltonian_bottom
+Checked SpinGap.Theory.two_sided
+Checked SpinGap.Theory.one_component
+Checked SpinGap.Theory.direct_probe
+Checked SpinGap.Theory.kl_gap
+Checked SpinGap.Theory.kl_direct
+Checked SpinGap.Theory.kl_exact
+Checked SpinGap.Theory.shear_point
+Checked SpinGap.Theory.shear_rest
+Checked SpinGap.Theory.shear_gap
+Checked SpinGap.Theory.packet_gap
+Checked SpinGap.Theory.packet_exact
+Checked SpinGap.Theory.window_criterion
+Checked SpinGap.Theory.sharp_window
+Checked SpinGap.Theory.fixed_shear
+Checked SpinGap.Theory.uniform_scale_iff
+Checked SpinGap.Theory.transfer_gap
+Checked SpinGap.Theory.full_spectra
+Checked SpinGap.Theory.contraction_iff
+Checked SpinGap.Theory.local_gap
+Checked SpinGap.Theory.charge_gap
+Checked SpinGap.Theory.compact_shear
+Checked SpinGap.Theory.approximate_shear
+Checked SpinGap.Theory.positions_gap
+Checked SpinGap.Theory.approximate_positions
+Checked SpinGap.Theory.two_positions
+Checked SpinGap.Theory.one_point
+Checked SpinGap.Theory.point_gap
+Checked SpinGap.Theory.momentum_gap
+Project kernel replay passed

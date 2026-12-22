@@ -1,0 +1,10 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Tube.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Tube.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.absorb_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.heat_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Term.localized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Term.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.TubeAction.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.LocalizedSpectrum.toAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.localized_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

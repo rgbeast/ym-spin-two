@@ -1,0 +1,7 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Diagonal.Resolution.weight_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.spin_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.spin_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.spin_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Polarization.damped_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.spin_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

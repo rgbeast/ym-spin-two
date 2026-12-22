@@ -1,0 +1,7 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.SchwartzIntegral.SummableTests.jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.SchwartzIntegral.SummableTests.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.SchwartzIntegral.total_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.SchwartzIntegral.approximate_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.SchwartzIntegral.seminorm_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.SchwartzIntegral.interchange' depends on axioms: [propext, Classical.choice, Quot.sound]

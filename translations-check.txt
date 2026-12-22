@@ -1,0 +1,8 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'SpinGap.Diagonal.Resolution.cont_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Diagonal.Resolution.Shift.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.SpatialFace.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.SpatialFace.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Operator.Spatial.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Flux.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinGap.Flux.Exterior.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
